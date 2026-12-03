@@ -31,7 +31,7 @@ const translations = {
     storyImpact: 'يعمل التطبيق مع Zoom وMicrosoft Teams وDiscord عبر VB-CABLE، وانتقل من التطوير والتجربة إلى الاستخدام الفعلي على أكثر من 100 جهاز داخل الشركة. وما زالت هناك أفكار وتطويرات قادمة بإذن الله.',
     storySignoff: 'AF Noise Cancellation · تطبيق Windows لسطح المكتب · تطوير Abdellatif Faisal',
     downloadEyebrow: 'جاهز لصوت أوضح؟', downloadTitle: 'صوت أنقى،<br><em>يبدأ من هنا.</em>',
-    downloadLead: 'حمّل التطبيق لويندوز وابدأ في تحسين صوت مكالماتك.', version: 'Windows 10 / 11 · 64-bit · الإصدار 1.0.0',
+    downloadLead: 'حمّل التطبيق لويندوز وابدأ في تحسين صوت مكالماتك.', version: 'Windows 10 / 11 · 64-bit · الإصدار 1.2.0',
     downloadNote: 'مجاني بالكامل، بلا اشتراكات، ومعالجة الصوت تتم على جهازك.', footer: 'صوتك. واضح. وعلى جهازك.'
   },
   en: {
@@ -68,7 +68,7 @@ const translations = {
     storyImpact: 'With VB-CABLE, the app works with Zoom, Microsoft Teams, and Discord. It has moved beyond development and trials into active use on more than 100 company devices, with more improvements planned.',
     storySignoff: 'AF Noise Cancellation · Windows desktop application · Developed by Abdellatif Faisal',
     downloadEyebrow: 'READY FOR CLEARER CALLS?', downloadTitle: 'Cleaner audio<br><em>starts here.</em>',
-    downloadLead: 'Download the Windows app and improve the sound on your calls.', version: 'Windows 10 / 11 · 64-bit · Version 1.0.0',
+    downloadLead: 'Download the Windows app and improve the sound on your calls.', version: 'Windows 10 / 11 · 64-bit · Version 1.2.0',
     downloadNote: 'Completely free, with no subscriptions. Audio is processed on your device.', footer: 'Your voice. Clear. On your device.'
   }
 };
